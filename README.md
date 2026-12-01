@@ -1,13 +1,16 @@
 # TripMate
 
-TripMate is a group trip planner. It keeps the itinerary, budget, bookings, packing list and travel crew for each trip in one place, so everyone can see the plan and shared costs are settled without a spreadsheet.
+TripMate is a group trip planner. It keeps the itinerary, budget, bookings, packing list and trip journal in one place, so everyone can see the plan and shared costs are settled without a spreadsheet.
 
-Live app: https://tripmate-jade.vercel.app
+This is version 2 (2026), a rebuild of the 2025 TripMate project around the flows a group actually uses on a trip.
+
+- Live app: https://tripmate-jade.vercel.app
+- Case study: https://kristashia.com/#tripmate
 
 ## Features
 
 - **Trips and home:** the trip happening now, upcoming trips and how much of each budget has been spent.
-- **Day-by-day itinerary:** plans sorted by time within each day, with places and notes.
+- **Day-by-day itinerary:** plans sorted by time within each day, with places and notes, plus a list of ideas for later.
 - **Budget and settle-up:** expenses in any currency with their own exchange rate, balances showing who owes whom, and the fewest payments needed to settle. A group of n people never needs more than n − 1 payments.
 - **Bookings:** stays, flights and activities with dates and confirmation codes.
 - **Packing list:** quick-add sets for beach, city, carnival and work trips.
@@ -35,7 +38,7 @@ npm run dev      # local development
 npm run build    # production build in dist/
 ```
 
-The first version of TripMate (React, TypeScript, shadcn/ui and Tailwind CSS) is kept on the `v1-react` branch.
+Version 1 (2025, built with React, TypeScript, shadcn/ui and Tailwind CSS) is kept on the `v1-react` branch.
 
 ## Author
 
