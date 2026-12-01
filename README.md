@@ -30,7 +30,7 @@ npm run dev      # local development
 npm run build    # production build in dist/
 ```
 
-The first version of TripMate (React, TypeScript, shadcn/ui and Tailwind CSS) is kept in the `v1-react` tag.
+The first version of TripMate (React, TypeScript, shadcn/ui and Tailwind CSS) is kept on the `v1-react` branch.
 
 ## Author
 
