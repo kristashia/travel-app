@@ -16,7 +16,12 @@ Live app: https://tripmate-jade.vercel.app
 
 ## Testing
 
-The settle-up logic was tested with a script that ran four sample trips (one mixing US and Trinidad and Tobago dollars) and 500 randomized trips with 2 to 7 people and 1 to 15 expenses each. In every case the balances summed to zero, the suggested payments left everyone even and no trip needed more than n − 1 payments.
+```bash
+npm test
+```
+
+- `tests/app.test.cjs` renders every page, trip tab and form with the sample trips and checks for broken text.
+- `tests/settle.test.cjs` runs 500 seeded random trips with 2 to 8 people and up to 30 expenses each, some in other currencies. In every trip the balances sum to zero, the suggested payments leave everyone even and no trip needs more than n − 1 payments.
 
 ## How it is built
 
